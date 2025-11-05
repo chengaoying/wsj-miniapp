@@ -1,0 +1,4 @@
+<scroll-view class="container" scroll-y="true">
+  <view class="title">{{title}}</view>
+  <rich-text nodes="{{html}}"></rich-text>
+</scroll-view>

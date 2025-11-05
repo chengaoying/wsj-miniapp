@@ -1,0 +1,12 @@
+<view class="container">
+  <block wx:for="{{list}}" wx:key="id">
+    <view class="item" data-link="{{item.link}}" bindtap="openArticle">
+      <text class="title">{{item.title}}</text>
+      <text class="meta">{{item.pubDate}}</text>
+      <text class="snippet">{{item.snippet}}</text>
+    </view>
+  </block>
+
+  <view wx:if="{{loading}}" class="loading">加载中...</view>
+  <view wx:if="{{finished}}" class="finished">没有更多了</view>
+</view>
